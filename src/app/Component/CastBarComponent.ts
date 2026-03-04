@@ -55,7 +55,7 @@ export class CastBarComponent implements OnInit, OnDestroy {
 	slideCastFill = 0;
 
 	subs: Subscription[] = [];
-	cancelTimer: number = null;
+	cancelTimer: ReturnType<typeof setTimeout> = null;
 
 	constructor(
 		protected cd: ChangeDetectorRef,

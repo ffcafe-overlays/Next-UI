@@ -15,7 +15,7 @@ export class Status {
 	duration = new BehaviorSubject<number>(0);
 	expired = new Subject<boolean>();
 
-	protected expiredTimeout: number;
+	protected expiredTimeout: ReturnType<typeof setTimeout> = null;
 
 	constructor(
 		public id: number

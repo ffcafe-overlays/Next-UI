@@ -52,7 +52,7 @@ export class UnitFrameComponent implements OnInit, OnDestroy {
 	hpBarColor = this.ownConfig.healthBar.barColor;
 
 	distanceInterval = 200;
-	distanceTimer: number = null;
+	distanceTimer: ReturnType<typeof setInterval> = null;
 	inRange = true;
 
 	baseContextMenuActions: ContextMenuItem[] = [

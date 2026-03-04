@@ -857,7 +857,7 @@ export class XivService {
 				return null;
 			}
 
-			let tim: number;
+			let tim: ReturnType<typeof setTimeout>;
 			const guid = this.generateGuid();
 			const oneTime = (event: any) => {
 				try {

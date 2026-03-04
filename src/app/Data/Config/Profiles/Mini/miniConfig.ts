@@ -10,7 +10,7 @@ import { miniPartyConfig }          from './miniPartyConfig';
 export const miniConfig: RecursivePartial<MainConfig> = {
 	version: 2,
 	fontFamily: 'Inter',
-	webFont: 'https://fonts.googleapis.com/css2?family=Inter&display=swap',
+	webFont: 'https://overlays.ffcafe.cn/fonts/inter.css',
 	customCss: '.progress-bar-fill {\nbackground-image: linear-gradient(rgba(50, 50, 50, 0.1), rgba(200, 200, 200, 0.3));\n}',
 	hpTemplate: '[hp:pct:f]%',
 	manaTemplate: '[mana:pct:f]%',

@@ -51,7 +51,7 @@ export class AuraIconComponent implements OnInit, OnDestroy {
 
 	stacks = 1;
 	timer = 0;
-	interval: number;
+	interval: ReturnType<typeof setInterval> = null;
 	ownConfig = this.conf.config.frames.auraBar;
 	updateInterval = 1000 / 2;
 	numberPrec = '1';
